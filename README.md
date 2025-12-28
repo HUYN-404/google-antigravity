@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Personal Finance Risk Dashboard
+
+A comprehensive financial analytics dashboard built with **Next.js 14**, designed to help users evaluate risk and projected returns across various asset classes.
+
+## Features
+
+- **Risk Analysis**: Visual indicators for low, medium, and high-risk investments.
+- **Return Calculators**: Interactive tools to project future value based on initial investment, monthly contributions, and time horizon.
+- **Asset Classes**:
+  - **Savings**: High-yield savings account projections.
+  - **Bonds**: Government and corporate bond yield analysis.
+  - **Index Funds**: Market index performance tracking.
+  - **Crypto**: Cryptocurrency volatility and potential return estimation.
+- **Modern UI**: Full Dark Mode support, responsive design, and accessible components using `shadcn/ui`.
+
+## Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **UI Components**: shadcn/ui, Radix UI, Lucide React
+- **Charts**: Recharts
+- **Language**: TypeScript
 
 ## Getting Started
 
-First, run the development server:
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. **Open the application**:
+   Navigate to [http://localhost:3000](http://localhost:3000) to view the dashboard.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/app`: Application routes (Savings, Bonds, Crypto, Index Funds).
+- `/components`: Reusable UI components and specific dashboard widgets.
+- `/lib`: Utility functions and constants.
+- `/public`: Static assets.
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
